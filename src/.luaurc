@@ -1,0 +1,19 @@
+{
+  "languageMode": "nonstrict",
+  "globals": [
+    "game",
+    "workspace",
+    "script",
+    "Instance",
+    "Vector3",
+    "Vector2",
+    "CFrame",
+    "Color3",
+    "Enum",
+    "TweenInfo",
+    "UDim",
+    "UDim2",
+    "task",
+    "warn"
+  ]
+}
